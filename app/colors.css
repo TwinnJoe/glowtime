@@ -1,0 +1,33 @@
+:root {
+/* Primary Colors */
+  --background: #f0efe7;
+  --card: #fafafa;
+  --green: #3a7a68;
+  --gold: #f0d277 ;
+  
+  /* Secondary Colors */
+  --dark: #233735;
+  --greyish: #758c85;
+  --grey: #e5e7eb;
+  --red: #ef4444;
+
+  /* Light shades */
+   --goldshade: #eed9aa;
+    --greenshade: #e8f1ee;
+    --blueshade: #dbeafe;
+
+/* Hover Glow */
+--green-glow: #4a9b85;
+--greyish-glow: #7a9e94;
+--goldshade-glow: #f5e1c0;
+--dark-glow: #2a3d37;
+
+
+/* Beautiful gradients */
+--greens: linear-gradient(135deg, #3c886c, #4ba384);
+--hero: linear-gradient(135deg, rgba(58, 122, 104, 0.5), rgba(74, 155, 133, 0.5));
+--golds: linear-gradient(135deg, #e8c96a, #e8cf8e);
+--cards: linear-gradient(145deg, #ffffff, #faf9f8);
+
+    
+}
