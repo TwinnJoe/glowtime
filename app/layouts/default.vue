@@ -159,6 +159,14 @@ const closeMenu = () => {
   font-weight: 700;
 }
 
+.nav-menu-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
 .nav-menu {
   display: flex;
   list-style: none;
